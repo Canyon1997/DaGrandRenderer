@@ -22,6 +22,10 @@ add_executable(DaGrandRenderer
 		DaGrandRenderer/Source/Shader.cpp
 		DaGrandRenderer/Source/Texture.cpp
 		DaGrandRenderer/Header/stb_image.h
+		DaGrandRenderer/Source/Camera.cpp
+		DaGrandRenderer/Header/Camera.h
+		DaGrandRenderer/Source/Input.cpp
+		DaGrandRenderer/Header/Input.h
 )
 
 target_include_directories(DaGrandRenderer PRIVATE
