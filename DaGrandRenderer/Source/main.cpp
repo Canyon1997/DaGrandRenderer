@@ -1,14 +1,16 @@
 #include <glad/glad.h>
 #include <glfw/glfw3.h>
+#include <glm/glm.hpp>
+#include <glm/ext/matrix_clip_space.hpp>
+#include <glm/ext/matrix_transform.hpp>
+#include <glm/gtc/type_ptr.hpp>
 #include <iostream>
 #include "Shader.h"
 #include <string>
 #include "Texture.h"
 
-// Math Libraries
-#include <glm/glm.hpp>
-#include <glm/gtc/matrix_transform.hpp>
-#include <glm/gtc/type_ptr.hpp>
+#include "Camera.h"
+#include "Input.h"
 
 // Window
 #include <windows.h>
@@ -37,12 +39,13 @@ glm::vec3 lightPos(0.0f, 1.0f, 0.0f);
 glm::vec3 lightColor(1.0f, 1.0f, 1.0f);
 
 // delta time
-float deltaTime = 0.0f;
-float lastFrame = 0.0f;
+static float deltaTime = 0.0f;
+static float lastFrame = 0.0f;
 
 // init functions
-bool initGlfw();
-bool initGlad();
+static bool initGlfw();
+
+static bool initGlad();
 
 // window functions
 GLFWwindow* createGlfwWindow(int width, int height, const std::string& windowName);
