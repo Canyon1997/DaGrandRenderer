@@ -2,7 +2,7 @@
 
 #include "../Header/Camera.h"
 
-void Camera::RotateCamera(const float mouseXPos, const float mouseYPos, const float deltaTime) {
+void Camera::RotateCamera(const float mouseXPos, const float mouseYPos) {
     if (bFirstFrame) {
         lastMouseXpos = mouseXPos;
         lastMouseYpos = mouseYPos;

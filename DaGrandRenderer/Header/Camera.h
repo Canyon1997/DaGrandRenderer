@@ -87,7 +87,7 @@ public:
         camInput = newInput;
     }
 
-    void RotateCamera(const float mouseXPos, const float mouseYPos, const float deltaTime);
+    void RotateCamera(const float mouseXPos, const float mouseYPos);
     void MoveCamera(const int inputKey, const float deltaTime);
 
 };
